@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.virtual_documents/
+
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+.virtualenvs/
+
+# Conda
+.conda/
+*.conda
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# Modelos e resultados grandes
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.model
+*.weights
+
+# Resultados gerados (manter estrutura de pastas)
+results/*.png
+results/*.csv
+results/*.json
+results/*.txt
+!results/.gitkeep
+
+# Dados temporários
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+
+# Arquivos específicos do projeto (temporários)
+.changelist.md
+.projeto_atualizado.md
+.gitignore_info.md
+*_info.md
+*_RESUMO*.md
+AMBIENTE_CONDA.md
+RESUMO_SCRIPTS_CONDA.md
+
+# Manter estrutura de pastas vazias
+!data/.gitkeep
+!tests/.gitkeep
+!results/.gitkeep
